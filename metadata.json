@@ -1,0 +1,6 @@
+{
+  "name": "AutoQuest",
+  "description": "Bảng điều khiển tự động vào game, quét màn hình và cấu hình dò sương, đánh man, farm tài nguyên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

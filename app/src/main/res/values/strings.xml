@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AutoQuest</string>
+    <string name="accessibility_service_label">AutoQuest Tự động chạm</string>
+    <string name="accessibility_service_description">Hỗ trợ thực hiện thao tác chạm tự động theo cấu hình dò sương, đánh man và farm tài nguyên khi bạn bật chế độ chạy.</string>
+
+    <string name="nav_overview">Quét &amp; Vào Game</string>
+    <string name="nav_fog">Dò sương</string>
+    <string name="nav_barbarian">Đánh man</string>
+    <string name="nav_farm">Tự động Farm</string>
+
+    <string name="banner_title">Trung Tâm Tự Động Hóa</string>
+    <string name="banner_subtitle">Vào game • Quét hình ảnh màn hình • Điều phối quân</string>
+
+    <string name="notification_channel_name">Quét Màn Hình Game</string>
+    <string name="notification_scanning_title">AutoQuest đang quét màn hình</string>
+    <string name="notification_scanning_active">Đang theo dõi &amp; xử lý tác vụ tự động</string>
+    <string name="notification_action_stop">Dừng quét</string>
+</resources>
